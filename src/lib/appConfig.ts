@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "84",
+  APP_SLUG: "habit100",
+  APP_NAME: "100-Day Habit Heatmap",
+  APP_SHORT_NAME: "Habit100",
+  APP_TAGLINE: "Track daily habits and 100-day challenges offline with a GitHub-style contribution heatmap and streak stats.",
+  CATEGORY: "utilities",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };

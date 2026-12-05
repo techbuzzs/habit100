@@ -1,0 +1,21 @@
+{
+  "id": "84",
+  "slug": "habit100",
+  "name": "100-Day Habit Heatmap",
+  "tagline": "Track daily habits and 100-day challenges offline with a GitHub-style contribution heatmap and streak stats.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://habit100.004044.xyz",
+  "secondaryUrl": "https://habit100.004044.xyz",
+  "related": [
+    "83",
+    "59",
+    "68"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
